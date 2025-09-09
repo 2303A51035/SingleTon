@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creational Design Patterns Demo</title>
+    <!-- Link to the stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for a nicer look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>E-commerce App Demo</h1>
+        <p>Implementing 5 Creational Design Patterns</p>
+    </header>
+
+    <main>
+        <!-- Card for Singleton Pattern -->
+        <section class="pattern-card">
+            <h2>1. Singleton Pattern: Shopping Cart</h2>
+            <p class="description">Ensures only one cart instance exists. Adding items from different sections updates the same cart.</p>
+            <div class="product-list">
+                <div class="product">
+                    <span>Gaming Laptop - ₹80,000</span>
+                    <button id="add-laptop-btn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <span>Wireless Mouse - ₹1,500</span>
+                    <button id="add-mouse-btn">Add to Cart</button>
+                </div>
+            </div>
+            <div class="output-area">
+                <strong>Cart Contents:</strong>
+                <ul id="cart-items">
+                    <li>(Cart is empty)</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Card for Factory Method Pattern -->
+        <section class="pattern-card">
+            <h2>2. Factory Method: Payment Gateway</h2>
+            <p class="description">Creates the correct payment processor object based on user selection without exposing creation logic.</p>
+            <select id="payment-method">
+                <option value="creditcard">Credit Card</option>
+                <option value="upi">UPI</option>
+                <option value="paypal">PayPal</option>
+            </select>
+            <button id="process-payment-btn">Pay ₹4,999</button>
+            <div class="output-area">
+                <strong>Status:</strong>
+                <p id="payment-status">(Awaiting payment)</p>
+            </div>
+        </section>
+        
+        <!-- Card for Abstract Factory Pattern -->
+        <section class="pattern-card">
+            <h2>3. Abstract Factory: UI Theme</h2>
+            <p class="description">Creates families of related UI elements (buttons, banners) that belong to a consistent theme.</p>
+            <button id="theme-toggle-btn">Toggle Diwali Sale Theme</button>
+            <div id="theme-container">
+                <button id="themed-button">Themed Button</button>
+                <div id="themed-banner">This is a themed banner!</div>
+            </div>
+        </section>
+
+        <!-- Card for Builder Pattern -->
+        <section class="pattern-card">
+            <h2>4. Builder Pattern: Product Filter</h2>
+            <p class="description">Constructs a complex search query step-by-step from user-selected filter options.</p>
+            <form id="filter-form">
+                <label for="filter-category">Category:</label>
+                <select id="filter-category">
+                    <option value="Electronics">Electronics</option>
+                    <option value="Fashion">Fashion</option>
+                </select>
+                <label for="filter-brand">Brand:</label>
+                <select id="filter-brand">
+                    <option value="Sony">Sony</option>
+                    <option value="Nike">Nike</option>
+                </select>
+                <button type="submit">Apply Filters</button>
+            </form>
+            <div class="output-area">
+                <strong>Generated Query:</strong>
+                <p id="filter-results">(No filters applied)</p>
+            </div>
+        </section>
+        
+        <!-- Card for Prototype Pattern -->
+        <section class="pattern-card">
+            <h2>5. Prototype Pattern: Product Customization</h2>
+            <p class="description">Creates new product configurations by cloning a default prototype, avoiding expensive object creation.</p>
+            <p><strong>Default:</strong> A white, size L T-Shirt.</p>
+            <button id="customize-btn">Customize with Random Color</button>
+            <div class="output-area">
+                <strong>Your Custom T-Shirt:</strong>
+                <p id="custom-product-display">(No customization yet)</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- The main JavaScript file that contains all the logic -->
+    <script type="module" src="script.js"></script>
+</body>
+</html>
